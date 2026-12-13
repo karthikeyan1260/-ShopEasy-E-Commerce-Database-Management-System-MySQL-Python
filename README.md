@@ -57,11 +57,13 @@ The project consists of **8 main relational tables**:
 | `reviews` | Stores customer product reviews |
 | `price_history` | Tracks product price changes |
 
-### 📊 Entity Relationship Diagram
+## 📊 Entity Relationship Diagram
 
-![ShopEasy ER Diagram](er_diagram.png)
+The following ER Diagram illustrates the database structure of ShopEasy, including tables, attributes, primary keys, foreign keys, and relationships between entities.
 
----
+<p align="center">
+  <img src="er_diagram.png" alt="ShopEasy Entity Relationship Diagram" width="100%">
+</p>
 
 ## ⚙️ Key Features
 
